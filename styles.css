@@ -237,6 +237,47 @@ button { font: inherit; }
 .card-links a:hover { color: var(--accent); border-color: var(--accent); }
 .filter-empty { color: var(--ink-soft); padding: 20px 0; }
 
+/* ---------- Illustration gallery (Instagram) ---------- */
+.art-gallery { margin-top: 56px; padding-top: 38px; border-top: 1px solid var(--line); }
+.art-gallery[hidden] { display: none; }
+.art-gallery-head {
+  display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
+  gap: 12px 24px; margin-bottom: 26px;
+}
+.art-gallery-head .card-tag { display: block; margin-bottom: 8px; }
+.art-gallery-head h3 {
+  font-family: var(--serif); font-weight: 500;
+  font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 1.15;
+  letter-spacing: -.025em; margin: 0;
+}
+.art-gallery-head h3 em { font-weight: 400; color: var(--accent); }
+.art-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.art-tile {
+  position: relative; display: block; overflow: hidden;
+  aspect-ratio: 1 / 1; border-radius: var(--radius);
+  border: 1px solid var(--line); background: var(--paper-2);
+}
+.art-tile img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform .5s cubic-bezier(.22, 1, .36, 1);
+}
+.art-tile:hover img, .art-tile:focus-visible img { transform: scale(1.05); }
+.art-cap {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  padding: 30px 12px 10px;
+  font-size: 12.5px; font-weight: 500; line-height: 1.3; color: #fff;
+  background: linear-gradient(to top, rgba(28, 27, 25, .82), rgba(28, 27, 25, 0));
+  opacity: 0; transform: translateY(6px);
+  transition: opacity .25s ease, transform .25s ease;
+  pointer-events: none;
+}
+@media (hover: hover) {
+  .art-tile:hover .art-cap, .art-tile:focus-visible .art-cap { opacity: 1; transform: none; }
+}
+@media (hover: none) {
+  .art-cap { display: none; }
+}
+
 /* ---------- About ---------- */
 .about-layout {
   display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
@@ -322,6 +363,12 @@ button { font: inherit; }
   .work-grid { grid-template-columns: 1fr; gap: 38px; }
   .exp-list li { grid-template-columns: 52px 1fr; gap: 10px; }
   .contact .primary-btn { white-space: normal; overflow-wrap: anywhere; justify-content: center; text-align: center; max-width: 100%; }
+  .art-gallery { margin-top: 40px; padding-top: 28px; }
+  .art-gallery-head { margin-bottom: 20px; }
+  .art-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+}
+@media (max-width: 520px) {
+  .art-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 }
 @media (max-width: 400px) {
   .cta-full { display: none; }

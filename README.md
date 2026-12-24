@@ -39,6 +39,13 @@ You can also embed this static site inside a Framer page via an embed/code compo
 - Removed forced lowercase text; proper heading hierarchy (1 H1, 6 H2), alt text on all images, visible focus states, reduced-motion support
 - All 9 Framer project pages linked alongside the Behance links; all 9 projects visible without "Load More"
 
+## Instagram illustration gallery (shown in the Illustration filter)
+- Added 12 artworks from [@shuhaxrt](https://www.instagram.com/shuhaxrt) (`assets/illustrations/ig-01.jpg` … `ig-12.jpg`, 640×640, 26–77 KB each, original files)
+- Selecting the **Illustration** filter shows the Illustrations project card plus a 4-column (3-column tablet, 2-column mobile) square gallery
+- Each tile links to its original Instagram post; hover reveals a short caption; images have descriptive alt text
+- Gallery is hidden under All / UI UX / Visual / Graphic filters to keep Selected Projects tidy
+- Verified at 320 / 390 / 768 / 1024 / 1440px: no horizontal overflow, 0 broken images, 0 console errors
+
 ## Image framing & responsive pass (audited at 320 / 390 / 768 / 1024 / 1440px)
 - All project mockups now sit in a uniform **3:2** frame with centered cropping (no more cut-off edges on the 16:9 and 3:2 artwork)
 - Square Procreate illustration (`illustration.png`) is shown **whole** with `object-fit: contain` / white card background in Work, and `mix-blend-mode: multiply` in "When I'm not designing" so its white background melts into the cream paper

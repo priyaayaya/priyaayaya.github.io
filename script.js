@@ -28,6 +28,7 @@
   const filters = document.querySelectorAll(".filter");
   const cards = document.querySelectorAll("#work-grid .work-card");
   const empty = document.getElementById("filter-empty");
+  const artGallery = document.getElementById("art-gallery");
 
   filters.forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -43,6 +44,7 @@
         card.hidden = !match;
         if (match) visible++;
       });
+      if (artGallery) artGallery.hidden = selected !== "illustration";
       empty.hidden = visible !== 0;
     });
   });
