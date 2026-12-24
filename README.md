@@ -42,8 +42,9 @@ You can also embed this static site inside a Framer page via an embed/code compo
 ## Instagram illustration gallery (shown in the Illustration filter)
 - Added 12 artworks from [@shuhaxrt](https://www.instagram.com/shuhaxrt) (`assets/illustrations/ig-01.jpg` … `ig-12.jpg`, 640×640, 26–77 KB each, original files)
 - Selecting the **Illustration** filter shows the Illustrations project card plus a 4-column (3-column tablet, 2-column mobile) square gallery
-- Each tile links to its original Instagram post; hover reveals a short caption; images have descriptive alt text
-- Gallery is hidden under All / UI UX / Visual / Graphic filters to keep Selected Projects tidy
+- Clicking any artwork opens a built-in **full-screen lightbox** (no redirect to Instagram): dark overlay with the artwork, caption, `01 / 12` counter, previous/next arrows, close button, keyboard support (← → Esc Tab), touch swipe, and scroll lock
+- The lightbox includes an optional "View on Instagram ↗" link for the original post
+- Images have descriptive alt text; gallery is hidden under All / UI UX / Visual / Graphic filters to keep Selected Projects tidy
 - Verified at 320 / 390 / 768 / 1024 / 1440px: no horizontal overflow, 0 broken images, 0 console errors
 
 ## Image framing & responsive pass (audited at 320 / 390 / 768 / 1024 / 1440px)
