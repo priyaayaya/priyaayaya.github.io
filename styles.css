@@ -144,7 +144,7 @@ button { font: inherit; }
 
 /* ---------- At a glance strip ---------- */
 .currently { border-block: 1px solid var(--line); background: var(--paper-2); }
-.currently-grid { display: grid; grid-template-columns: repeat(3, 1fr); }
+.currently-grid { display: grid; grid-template-columns: repeat(2, 1fr); }
 .currently-grid > div { padding: 26px 28px; border-right: 1px solid var(--line); }
 .currently-grid > div:first-child { padding-left: 0; }
 .currently-grid > div:last-child { border-right: 0; }
